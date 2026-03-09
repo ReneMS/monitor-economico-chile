@@ -25,6 +25,6 @@ Una herramienta robusta en Python para consultar indicadores económicos clave e
    ```
 3. Ejecuta el programa:
    ```bash
-  python main.py
-  ```
+   python main.py
+   ```
 4. Consulta los indicadores económicos y revisa el archivo `historial_economico.csv` para ver el historial de consultas.
